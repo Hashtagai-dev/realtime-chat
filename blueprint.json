@@ -1,0 +1,24 @@
+{
+  "name": "realtime-chat",
+  "version": "0.1.0",
+  "entry": "README.md",
+  "kind": "project",
+  "description": "Real-time chat (DMs, groups, channels): ordered messages, sync after reconnect, read receipts, unread counts, presence, typing, attachments, push, multi-node WebSockets",
+  "layers": [
+    "backend",
+    "frontend",
+    "api",
+    "data",
+    "infra"
+  ],
+  "stack": [
+    "TypeScript",
+    "NestJS",
+    "Socket.IO or ws",
+    "PostgreSQL",
+    "Redis"
+  ],
+  "reference": "Patterns from RocketChat/Rocket.Chat, mattermost/mattermost, zulip/zulip, matrix-org/synapse, socketio/socket.io (no code copied)",
+  "license": "MIT",
+  "origin": "Hashtag AI (original content)"
+}
